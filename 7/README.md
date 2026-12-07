@@ -13,6 +13,9 @@ We'll dive deep into four main optimization approaches: **Quantization** — the
 ### 💻 Practice Notebook
 - **Jupyter Notebook:** [`knowledge_distil.ipynb`](./knowledge_distil.ipynb)
 
+## 📝 Homework Assignment
+- **Assignment Details:** [Google Drive Document](https://docs.google.com/document/d/1leCDGSiVA9wwLebYONn1ssB5bzAkf1tpjLZ8mifZrYU/edit?usp=sharing)
+
 ---
 
 *This lecture provides deep insights into efficient deep learning techniques — the essential knowledge for optimizing and deploying large models, enabling state-of-the-art neural networks to run efficiently on edge devices, mobile platforms, and production environments with limited computational resources.*

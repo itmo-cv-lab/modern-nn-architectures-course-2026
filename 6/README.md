@@ -11,6 +11,9 @@ This lecture explores multimodal neural network architectures that can process a
 ### 💻 Practice Notebook
 - **Jupyter Notebook:** [`CLIP.ipynb`](./CLIP.ipynb)
 
+## 📝 Homework Assignment
+- **Assignment Details:** [Google Drive Document](https://docs.google.com/document/d/1bFVOiAVKQsuTGxOUJ4iRUHyUMtgt6WcIAs4gg3ip0UA/edit?usp=sharing)
+
 ---
 
 *This lecture provides deep insights into multimodal architectures — the technology behind state-of-the-art vision-language models that enable seamless understanding and generation across visual and textual domains.*
