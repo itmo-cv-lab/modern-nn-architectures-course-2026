@@ -5,9 +5,11 @@ This lecture explores advanced concepts in modern Transformer architectures and 
 ## 📚 Course Materials
 
 ### 📖 Lecture Slides
+- **PDF Version:** [`3_transformer_advanced.pdf`](./3_transformer_advanced.pdf)
+- **PowerPoint Version:** [`3_transformer_advanced.pptx`](./3_transformer_advanced.pptx)
 
 ### 💻 Practice Notebook
-
+- **LoRA / QLoRA:** [`01_lora_qlora.ipynb`](./01_lora_qlora.ipynb)
 
 ## 📝 Homework Assignment
 - **Assignment Details:** [Google Drive Document](https://docs.google.com/document/d/1UI1qAYeDnAK8zHcaNPFUSdI8sSEQq_8NAnlVLpXCdHo/edit?usp=sharing)
