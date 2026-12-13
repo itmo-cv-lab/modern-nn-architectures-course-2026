@@ -34,6 +34,35 @@ This lecture explores essential model compression and optimization techniques fo
 - **📁 Google Drive:** [For Homework](https://drive.google.com/drive/folders/11te9R9Wwx58D4VAjEQ5IdL0lmaTxpuX2?usp=sharing)
 - **📊 Assignment Tracker:** [Homework Progress Table](https://docs.google.com/spreadsheets/d/1pc_zJbCpdEBaWPRkKPSP1UM-KCUeqMoUo9EPHxbbfE8/edit?usp=sharing)
 
+## 📝 Exam Questions
+
+[Google Drive Document](https://docs.google.com/document/d/1dplSEI0buxK7vDD1hLSEURBMh7kS2FLxuRRLR28Ev4I/edit?usp=sharing)
+
+1. Свертка в нейронных сетях: определение, математический смысл, основные параметры (stride, padding, dilation, kernel size), роль feature extraction. Pooling. Transpose Convolution.
+2. Архитектуры CNN: LeNet, AlexNet, VGG-16, GoogleNet, Inception, Inception v2, ResNet, MobileNet, EfficientNet — их ключевые свойства, отличия, эволюция идей.
+3. Byte Pair Encoding (BPE) и Positional Encoding.
+4. Архитектура трансформера: ключевые блоки, идея attention, self-attention, multi-head self-attention, feed-forward layers.
+5. GPT-модели: архитектура, masked self-attention, механизмы семплинга (Top-P, Top-K, Temperature).
+6. Scaling Laws для LLM: основные выводы, что именно масштабировали, какие следствия для практики.
+7. K-value cache и speculative decoding: зачем нужны, для чего используются, особенности.
+8. Разновидности self-attention: Grouped Query Attention (GQA), Multi Query Attention (MQA), Sliding Window attention, Sparse Attention, Mixture of Experts (MoE), Multi-Head Latent Attention (MLA).
+9. Дообучение моделей c помощью LoRa: как работает, инициализация, когда стоит использовать.
+10. Авторегрессионные модели: как работают, принцип предсказания следующего токена, особенности генерации.
+11. GAN-архитектура: основной принцип, состязательное обучение, проблема likelihood; ключевые проблемы GAN: mode collapse, неустойчивая сходимость, vanishing gradients.
+12. Wasserstein GAN: Wasserstein distance, W-loss, процесс обучения.
+13. VAE: ELBO, reparameterization trick, структура энкодера/декодера, особенности тренировки.
+14. Диффузионные модели: архитектура, процесс прямой и обратной диффузии, обучение и инференс, ключевые особенности.
+15. DIT, Stable Diffusion 1.5 / 2.1 / XL: архитектуры, различия, сильные и слабые стороны, основные принципы улучшений.
+16. Fine-tuning в диффузии: LoRA для диффузии, IP-Adapter, ControlNet — как работают, зачем применяются.
+17. CLIP: архитектура, обучение, свойства, применение.
+18. BLIP / BLIP-2 / BLIP-Instruct: архитектура, как работает vision-language обучение, отличия между версиями.
+19. Grounding DINO, YOLO-World, SAM: ключевые идеи, архитектуры, сферы применения.
+20. Linear Quantization: как работает, способы применения, особенности хранения параметров, борьба с outliers.
+21. Palettization: как работает, сценарии применения, плюсы и минусы.
+22. Pruning: что это такое, алгоритмы.
+23. Knowledge Distillation: что это, способы применения, преимущества, основные схемы teacher–student.
+24. Mixed Precision: что это, зачем используется, особенности FP16/BF16, влияние на скорость и память.
+
 ---
 
 *Navigate through the lectures using the links above to access course materials, practice notebooks, and homework assignments.*
